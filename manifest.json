@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-13",
   "source": {
     "name": "Dart Connect",
     "url": "https://league.dartconnect.com",
@@ -2032,8 +2032,8 @@
       "rows_in": 194,
       "rows_out": 194,
       "bytes": 38377,
-      "sha256": "01ad87cb39ba680b8736b16a6ca9e5ee7080f0c69b6430561c75811403651f1c",
-      "archived_at": "2026-12-07",
+      "sha256": "3646b64ea42e401f8b007fac81285e0e7da2d5779565cb43f4903d8ae6d646e2",
+      "archived_at": "2026-12-13",
       "source_file": "ADDA_Fall_2026_all_cricket_leaderboard_09_14_26-12_01_26.csv"
     },
     {
@@ -2094,8 +2094,8 @@
       "rows_in": 346,
       "rows_out": 226,
       "bytes": 18063,
-      "sha256": "1cb746718089a724817fd7470393067ac44b0300fd93e8b32bedbffb9b05422a",
-      "archived_at": "2026-11-04",
+      "sha256": "e5262745f82210d18fbd58c0f01479d43923ecef932baee527170e2b2d86e38f",
+      "archived_at": "2026-12-13",
       "source_file": "ADDA_Fall_2026_players.csv"
     },
     {
@@ -2112,7 +2112,7 @@
       "phase": "post",
       "date_range": {
         "start": "2026-12-07",
-        "end": "2026-12-07"
+        "end": "2026-12-12"
       },
       "division_scope": [
         "ADDA Cup",
@@ -2120,11 +2120,11 @@
         "Rob Spears Memorial Cup"
       ],
       "columns_removed": [],
-      "rows_in": 9,
-      "rows_out": 9,
-      "bytes": 2322,
-      "sha256": "57db55ca5bd798ee7e3c80e47b080d7ded11437c31ffa1938d4a7c890429e468",
-      "archived_at": "2026-12-09",
+      "rows_in": 18,
+      "rows_out": 18,
+      "bytes": 4623,
+      "sha256": "977aeceff5c4e123d748b25a39a09f2fb08aa567f5c5f3502bb5b6507fc05ede",
+      "archived_at": "2026-12-13",
       "source_file": "Fall_2026_Match_Log_export-POST.csv"
     },
     {
@@ -3302,7 +3302,7 @@
   "adda": {
     "path": "adda/",
     "owned_by": "ADDA",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-13",
     "note": "ADDA's own canonical layer (players.csv, teams.csv) and DC-id crosswalks (player_crosswalk.csv, team_crosswalk.csv), NOT Dart Connect data. May be corrected on future merges. Unresolved rows are published as unresolved, never guessed.",
     "files": [
       {
