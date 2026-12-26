@@ -178,36 +178,36 @@ adda_team_id,league,season_num,dc_season_id,dc_team,division,dc_season_team_id,m
 228,ADDA,63,22819,We're Sexy and We Throw It,A,353182,name,resolved,
 320,ADDA,63,22819,Who Darted?,E,354769,name,resolved,
 2,ADDA,63,22819,Yacht Dawgs,B,353191,name,resolved,
-302,ADDA,64,24577,'Bout to Bust,B,383293,name,resolved,
-301,ADDA,64,24577,Armed and Hammered,E,383290,name,resolved,
-246,ADDA,64,24577,Castleberry Hill Dart Club,D,383269,name,resolved,
-209,ADDA,64,24577,Dart Attacks,E,383284,name,resolved,
-277,ADDA,64,24577,Dart Bags,D,383251,name,resolved,
-322,ADDA,64,24577,Dartsiders,E,383317,name,resolved,
-275,ADDA,64,24577,Darty Birds,B,383245,name,resolved,
-99,ADDA,64,24577,Darty Rotten Scoundrels,A,383233,name,resolved,
-289,ADDA,64,24577,Dirty Darters,B,383266,name,resolved,
-316,ADDA,64,24577,Finer Points,A,383308,name,resolved,
-81,ADDA,64,24577,Flight Club,D,383287,name,resolved,
-190,ADDA,64,24577,Gatitos de la Muerte,C,383272,name,resolved,
-48,ADDA,64,24577,Hug a Doug,D,383260,name,resolved,
-282,ADDA,64,24577,MBT20,C,383263,name,resolved,
-243,ADDA,64,24577,Menace II Sobriety,A,383218,name,resolved,
-311,ADDA,64,24577,Napoleon BonaDarte,C,383299,name,resolved,
-245,ADDA,64,24577,Needledicks,D,383254,name,resolved,
-47,ADDA,64,24577,Off in the Woods,C,383257,name,resolved,
-321,ADDA,64,24577,Old Darty Bastards,D,383320,name,resolved,
-241,ADDA,64,24577,Paul Dart Mall Cop,A,383236,name,resolved,
-314,ADDA,64,24577,Plan B,E,383305,name,resolved,
-177,ADDA,64,24577,Projectile Dysfunction,B,383278,name,resolved,
-240,ADDA,64,24577,The Drunken Phoenix,A,383227,name,resolved,
-310,ADDA,64,24577,Throwing Shade,B,383296,name,resolved,
-312,ADDA,64,24577,Turtle Tantrum Dart Club,E,383302,name,resolved,
-196,ADDA,64,24577,UFO's,C,383275,name,resolved,
-266,ADDA,64,24577,USS Big Hard,C,383281,name,resolved,
-228,ADDA,64,24577,We're Sexy and We Throw It,A,383230,name,resolved,
-320,ADDA,64,24577,Who Darted?,E,383314,name,resolved,
-2,ADDA,64,24577,Yacht Dawgs,B,383239,name,resolved,
+,ADDA,64,24577,'Bout to Bust,B,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Armed and Hammered,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Castleberry Hill Dart Club,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Dart Attacks,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Dart Bags,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Dartsiders,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Darty Birds,B,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Darty Rotten Scoundrels,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Dirty Darters,B,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Finer Points,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Flight Club,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Gatitos de la Muerte,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Hug a Doug,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,MBT20,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Menace II Sobriety,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Napoleon BonaDarte,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Needledicks,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Off in the Woods,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Old Darty Bastards,D,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Paul Dart Mall Cop,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Plan B,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Projectile Dysfunction,B,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,The Drunken Phoenix,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Throwing Shade,B,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Turtle Tantrum Dart Club,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,UFO's,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,USS Big Hard,C,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,We're Sexy and We Throw It,A,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Who Darted?,E,,name,unresolved,no_canonical_team_season
+,ADDA,64,24577,Yacht Dawgs,B,,name,unresolved,no_canonical_team_season
 305,ADDACL,23,12232,Artful Darters,Coed,,name,resolved,
 258,ADDACL,23,12232,ATLiens,Coed,,name,resolved,
 280,ADDACL,23,12232,Chute Whale,Coed,,name,resolved,
@@ -256,14 +256,14 @@ adda_team_id,league,season_num,dc_season_id,dc_team,division,dc_season_team_id,m
 307,ADDACL,26,21067,Thrown Together,Coed,325519,name,resolved,
 315,ADDACL,26,21067,Two Tossers,Coed,325558,name,resolved,
 183,ADDACL,26,21067,We've Already Won,Coed,325495,name,resolved,
-323,ADDACL,27,24205,A-P-D,Coed,372106,name,resolved,
-258,ADDACL,27,24205,ATLiens,Coed,372028,name,resolved,
-324,ADDACL,27,24205,Bless Your Dart,Coed,372109,name,resolved,
-280,ADDACL,27,24205,Chute Whale,Coed,372025,name,resolved,
-325,ADDACL,27,24205,Dartocracy of the Oche,Coed,372112,name,resolved,
-233,ADDACL,27,24205,No Bulls Hit,Coed,372019,name,resolved,
-236,ADDACL,27,24205,Recovering Catholics,Coed,372034,name,resolved,
-328,ADDACL,27,24205,She’s Just Here for the Beer,Coed,373996,name,resolved,
-286,ADDACL,27,24205,Snake Nation,Coed,372013,name,resolved,
-308,ADDACL,27,24205,Stupid Triple 1,Coed,372043,name,resolved,
-307,ADDACL,27,24205,Thrown Together,Coed,372046,name,resolved,
+,ADDACL,27,24205,A-P-D,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,ATLiens,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Bless Your Dart,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Chute Whale,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Dartocracy of the Oche,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,No Bulls Hit,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Recovering Catholics,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,She’s Just Here for the Beer,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Snake Nation,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Stupid Triple 1,Coed,,name,unresolved,no_canonical_team_season
+,ADDACL,27,24205,Thrown Together,Coed,,name,unresolved,no_canonical_team_season

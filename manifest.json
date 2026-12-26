@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-26",
   "source": {
     "name": "Dart Connect",
     "url": "https://league.dartconnect.com",
@@ -3302,7 +3302,7 @@
   "adda": {
     "path": "adda/",
     "owned_by": "ADDA",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-26",
     "note": "ADDA's own canonical layer (players.csv, teams.csv) and DC-id crosswalks (player_crosswalk.csv, team_crosswalk.csv), NOT Dart Connect data. May be corrected on future merges. Unresolved rows are published as unresolved, never guessed.",
     "files": [
       {
@@ -3317,19 +3317,19 @@
       {
         "path": "adda/teams.csv",
         "kind": "canonical",
-        "rows": 61,
-        "bytes": 2526,
-        "sha256": "891cd784fc649ebddc8aae81a6d497f16591aa2ad64897451dfd208c9d439c14",
-        "archived_at": "2026-10-10",
+        "rows": 57,
+        "bytes": 2353,
+        "sha256": "75978975ebe221fc2bb41f8623ce5c180c7cf9236aadb959399d6e1f8ba568d1",
+        "archived_at": "2026-12-26",
         "by_status": {}
       },
       {
         "path": "adda/player_crosswalk.csv",
         "kind": "crosswalk",
         "rows": 1768,
-        "bytes": 145153,
-        "sha256": "53fe620ee1a8553e6b94a3886af38a1c308c7bb807c8e0e7947231c5f6674fe0",
-        "archived_at": "2026-11-03",
+        "bytes": 151650,
+        "sha256": "ad1b52305abbd591aa35baf6a4130a694bff927b2c1112939e03a8cf72704d08",
+        "archived_at": "2026-12-26",
         "by_status": {
           "resolved": 1561,
           "placeholder": 207
@@ -3339,11 +3339,12 @@
         "path": "adda/team_crosswalk.csv",
         "kind": "crosswalk",
         "rows": 268,
-        "bytes": 14908,
-        "sha256": "0abc6a622650f992cac6503efc27bebdb76e2037cd87896909df320639c8b735",
-        "archived_at": "2026-10-10",
+        "bytes": 15611,
+        "sha256": "627a7e4256c68df681821438440638da04f31bff1fc423c1d136af1bb577ded0",
+        "archived_at": "2026-12-26",
         "by_status": {
-          "resolved": 268
+          "resolved": 227,
+          "unresolved": 41
         }
       }
     ]
